@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Root Estimate", "Root Estimate.csproj", "{35B18FA0-5BD4-4127-89C4-696442C35F5E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35B18FA0-5BD4-4127-89C4-696442C35F5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35B18FA0-5BD4-4127-89C4-696442C35F5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35B18FA0-5BD4-4127-89C4-696442C35F5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35B18FA0-5BD4-4127-89C4-696442C35F5E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54325C3D-CD76-464C-8866-7D90C7112B92}
+	EndGlobalSection
+EndGlobal
